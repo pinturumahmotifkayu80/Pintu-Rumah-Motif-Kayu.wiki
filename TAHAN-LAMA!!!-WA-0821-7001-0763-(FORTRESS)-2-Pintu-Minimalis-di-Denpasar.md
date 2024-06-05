@@ -1,6 +1,6 @@
 TAHAN LAMA!!! WA 0821 7001 0763 (FORTRESS) 2 Pintu Minimalis di Denpasar, Daun Pintu 2 Minimalis di Manggis, Daun Pintu Kupu Tarung Minimalis di Banjarangkan, Daun Pintu Kupu Tarung Terbaru di Baturiti, Daun Pintu Minimalis Modern di Penebel.
 
-![](blob:https://id.pinterest.com/f261fe15-f917-4985-94f1-f8d064cc7204)
+![](https://i.pinimg.com/736x/00/42/a4/0042a49e64133c11f3af794f228285c4.jpg)
 
 FORTRESS adalah produk Pintu Baja Motif Kayu Sebuah terobosan inovasi terbaru sebagai alternatif pengganti pintu rumah konvensional yang mengunakan material baja sebagai bahan baku utamanya.
 
