@@ -1,6 +1,6 @@
 TERBAIK!!! WA 0821 7001 0763 (FORTRESS) Bukaan Pintu Rumah di Deli Serdang, Daun Pintu Kamar Minimalis di Sirapit, Daun Pintu Kupu Tarung Minimalis Terbaru di Sosopan, Daun Pintu Minimalis Kupu Tarung di Sarudik, Daun Pintu Modern di Rambutan.
 
-![](blob:https://id.pinterest.com/6af0f52f-0d4a-4b0d-94ac-b29cc476b1df)
+![](https://i.pinimg.com/736x/60/fc/64/60fc644a43a773fc40abfb79f2c1718a.jpg)
 
 FORTRESS adalah produk Pintu Baja Motif Kayu Sebuah terobosan inovasi terbaru sebagai alternatif pengganti pintu rumah konvensional yang mengunakan material baja sebagai bahan baku utamanya.
 
