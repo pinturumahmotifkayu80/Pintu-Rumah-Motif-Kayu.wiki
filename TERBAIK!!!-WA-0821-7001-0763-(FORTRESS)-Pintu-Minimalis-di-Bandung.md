@@ -1,6 +1,6 @@
 TERBAIK!!! WA 0821 7001 0763 (FORTRESS) Pintu Minimalis di Bandung, Pintu Minimalis 1 Pintu Terbaru di Bekasi, Daun Pintu Minimalis di Ciamis, Pintu Kamar Minimalis di Cirebon, Pintu Minimalis 2 Pintu Terbaru di Indramayu.
 
-![](blob:https://id.pinterest.com/dd478b26-d27a-40fc-beae-6868475d71cd)
+![](https://i.pinimg.com/736x/7d/1e/55/7d1e557a7f6dd9cc5502ee9222cea027.jpg)
 
 FORTRESS adalah produk Pintu Baja Motif Kayu Sebuah terobosan inovasi terbaru sebagai alternatif pengganti pintu rumah konvensional yang mengunakan material baja sebagai bahan baku utamanya.
 
