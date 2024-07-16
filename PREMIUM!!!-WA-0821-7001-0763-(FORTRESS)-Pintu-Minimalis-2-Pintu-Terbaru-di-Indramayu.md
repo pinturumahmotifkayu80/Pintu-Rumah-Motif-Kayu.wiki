@@ -1,6 +1,6 @@
 PREMIUM!!! WA 0821 7001 0763 (FORTRESS) Pintu Minimalis 2 Pintu Terbaru di Indramayu, Pintu Kupu Tarung Minimalis di Kuningan, Daun Pintu Minimalis Terbaru di Pangandaran, Pintu Besi Minimalis 1 Pintu di Subang, Pintu Depan Minimalis di Sumedang.
 
-![](blob:https://id.pinterest.com/41158b63-3977-434e-9f47-2352e1b6857e)
+![](https://i.pinimg.com/736x/64/07/b6/6407b6715fbd9ae1e50975593eddb05d.jpg)
 
 FORTRESS adalah produk Pintu Baja Motif Kayu Sebuah terobosan inovasi terbaru sebagai alternatif pengganti pintu rumah konvensional yang mengunakan material baja sebagai bahan baku utamanya.
 
