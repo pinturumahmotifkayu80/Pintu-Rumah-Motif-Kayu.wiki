@@ -1,6 +1,6 @@
 KUAT!!! WA 0821 7001 0763 (FORTRESS) Pintu Double Besi Rumah Minimalis di Tangerang Selatan, Pintu Double Rumah Minimalis di Bandung Barat, Pintu Dua Daun Minimalis di Bogor, Pintu Garis Minimalis di Cianjur, Pintu Kamar Besi Minimalis di Garut.
 
-![](https://www.scribd.com/document/754214259/KUAT-WA-0821-7001-0763-FORTRESS-Pintu-Double-Besi-Rumah-Minimalis-Di-Tangerang-Selatan)
+![](https://html.scribdassets.com/lnapyxym8cu94n3/images/1-a3f33f230f.jpg)
 
 FORTRESS adalah produk Pintu Baja Motif Kayu Sebuah terobosan inovasi terbaru sebagai alternatif pengganti pintu rumah konvensional yang mengunakan material baja sebagai bahan baku utamanya.
 
